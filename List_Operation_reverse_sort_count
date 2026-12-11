@@ -1,0 +1,37 @@
+#reverse
+days_of_week = ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"]
+print(days_of_week)
+days_of_week.reverse()
+print(days_of_week)
+
+number = [1,5,7,8,9]
+print(number)
+number.reverse()
+print(number)
+
+#sort
+days_of_week = ["Monday","Tuesday","Wednesday","Thursday","Friday","Saturday"]
+print(days_of_week)
+days_of_week.sort()
+print(days_of_week)
+
+nums = [22,74,85,5,4,36,45]
+print(nums)
+nums.sort(reverse=True)
+print("sorted list", nums)
+
+#Count()
+nums = [22,74,85,5,4,36,45,22,74,5,5,36,36]
+
+print(nums)
+print(nums.count(22))
+
+#membership operator
+#in()
+language = ["Python","C++","Java","dotnet"]
+print("C++" in language)
+
+#not in
+language = ["Python","C++","Java","dotnet"]
+print("java script" not in language)
+
